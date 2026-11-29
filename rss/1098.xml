@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Fri, 27 Nov 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Mon, 30 Nov 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Thu, 26 Nov 2026 22:46:19 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 21:32:37 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,40 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>K m/s^2 PSE[104, 53, 8, d/di(3)], Pferd + Heu= Pfui/Pfe, sqrt(E/m)*(R*I)*r^2*f(x)</title>
+      <title>01001100 01100101 01110100 01110011 01100011 01101000 01101111, by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (A, O) Others: 5.20</description>
-      <guid isPermaLink="false">e091cfcbe44f41a29e974960615823b69a61ddb00dc344c98b759a29aeee6e62</guid>
+      <description>Studyteller (A, F, O, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">2f65884622e8d04feadb11b9d44a5d8806f35e70ce51f0f253c3e9697baa009c</guid>
     </item>
     <item>
       <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">a8df11ed7bbb39d9c87a0b6929e72aae003660d5500d90486dfc5eb97cc1906e</guid>
+      <guid isPermaLink="false">14681fe1054331ae28c934a8055acb7740c8b62cb85c55d12d9e94dbfcf558ad</guid>
     </item>
     <item>
-      <title>Karfiol-Erdäpfelcurry, Cous Cous | Kurkuma | Kardamom</title>
+      <title>Letscho, Süßkartoffel | Kornspitz | Cashew</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">b972ec9280e435dc6664703492a0f22cede9022e4f5336ebd987c6df7ad27ded</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, F, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">ee67164da472c3d5ea54a415eebc564a9efba5af8184c009787a5d9dd9f7f4e0</guid>
     </item>
     <item>
-      <title>Putengeschnetzeltes, Sauerrahmsauce | Bulgur</title>
+      <title>Boeuf Stroganoff, Rind | Sauerrahm | Spätzle</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, G, L, O) Others: 8.20</description>
-      <guid isPermaLink="false">a1752c7f5a833febb4b49d0f825f01c24a76d0f6c0cf45867e26db340dabd40e</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, L, M, O) Others: 8.20</description>
+      <guid isPermaLink="false">034ec6c5367393660e0e49a4f45715250952b2004f7847be9752059cd5415ab8</guid>
     </item>
     <item>
-      <title>Pochiertes Zanderfilet, Weißweinsauce | Dillkartoffeln |, Julienne vom Wurzelgemüse</title>
+      <title>Wiener Surschnitzel vom Schwein, Petersilerdäpfel | Zitrone</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (D, F, L, O) Others: 12.90</description>
-      <guid isPermaLink="false">d419e84fc696c0e05943c524f8fd74ea9c77c2aa0a9a4aa29f61bb5acf0edf19</guid>
+      <description>Tagesgerichte (A, C) Others: 9.70</description>
+      <guid isPermaLink="false">6e0bd7674d0ad10af3073054a959c83b37ec4919949133d6e1db2386aa683329</guid>
     </item>
     <item>
-      <title>Indisches Curry, Melanzani | Kichererbsen | Hirse</title>
+      <title>Indisches Linsenragout, Halloumi | Cous Cous | Rucola-Pesto</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (L, O, VEGAN) Others: 7.20</description>
-      <guid isPermaLink="false">765a7916f4c4adf93ccbc72638ec8cb36f5a4f37321d174afc9a194b8cb53409</guid>
+      <description>Tagesgerichte (A, C, F, G, H, O) Others: 7.90</description>
+      <guid isPermaLink="false">3cfe85c6ed3294e21a0da3dd3a01c7b5f09851d33f676a51050fe482068aefcd</guid>
     </item>
   </channel>
 </rss>
