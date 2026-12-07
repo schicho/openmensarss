@@ -2,52 +2,16 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Mon, 07 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Tue, 08 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Sun, 06 Dec 2026 21:36:24 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 21:30:38 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
       <title>OpenMensa RSS Generator</title>
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
-    <item>
-      <title>Safari/sqrt(-1) * Stoffmenge (r=a, a=r) R([H-O-H] &lt;- sehr kalt), (Flaschen, Rückgabe, Geld) *cm^3, by anonymen Physiker</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (O, STUDY TELLER) Others: 5.20</description>
-      <guid isPermaLink="false">b19d393396e777aa312be0ff5958993e2fdb793b6040c5a3fd13f2d0e3d09ce8</guid>
-    </item>
-    <item>
-      <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">d2ec5961310858b36f41b15e20c7da1bfb448d884fe72886791588072bd465a7</guid>
-    </item>
-    <item>
-      <title>Safran-Reispfandl, Paprika | Erbsen | Rucola</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">660d883cf6463d54237963c8aa32180b25d9c1df33592fa2d0eaae3295e24e72</guid>
-    </item>
-    <item>
-      <title>Geschmortes Rind aus Österreich, Majoransauce | Butterspätzle</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, L, O) Others: 8.20</description>
-      <guid isPermaLink="false">56df18fdb5e3a0b14c593c37c147922e1fc34ca55d09a77a22abc6147c855324</guid>
-    </item>
-    <item>
-      <title>Überbackenes Putenschnitzel, Mozzarella | Spaghetti | Paradeiser &amp; Oliven</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, G, H, O) Others: 11.30</description>
-      <guid isPermaLink="false">b7cd2a827588368258edc4116b85c276b9ce95ceb90acea1396bcb15a84b7c6c</guid>
-    </item>
-    <item>
-      <title>Pilz-Schmortopf, Cous Cous | Dattel-Joghurt</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, G, L, O) Others: 7.90</description>
-      <guid isPermaLink="false">d1ea3cd1cb940909b2fd1d0789de9b317081ff46966779e13e1446de953d7bf9</guid>
-    </item>
   </channel>
 </rss>
