@@ -2,16 +2,52 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Tue, 08 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Wed, 09 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Mon, 07 Dec 2026 21:30:38 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 03:19:28 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
       <title>OpenMensa RSS Generator</title>
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
+    <item>
+      <title>eeefGimnopstü, by anonymen Physiker</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Studyteller (A, H, L, O, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">43bf75f519dab68e12be0b98b6d52423404b5a5344869a7ea99ec9a40ec788c4</guid>
+    </item>
+    <item>
+      <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
+      <guid isPermaLink="false">d78b36daa7760313a9db0aafc83ecda5e3911e2f710041cc2e11ad02fce832c3</guid>
+    </item>
+    <item>
+      <title>Gemüseeintopf, Bulgur | Cashew</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, H, L, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">0d5b125461cf668b0df89bbfc53f4298ed38aead72577a412502b2839639c37c</guid>
+    </item>
+    <item>
+      <title>Klassisches Paprikahuhn, Paprika Sauce | Hörnchen</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, O) Others: 8.20</description>
+      <guid isPermaLink="false">f1ff61c966c9351d4538cfb25117d6ff6ada4ed6d25169599fc69c6cbbc904af</guid>
+    </item>
+    <item>
+      <title>Burger vom Bio-Rind, Speck | Tomate | Salat |, Potato Wedges | Coleslaw</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Tagesgerichte (A, BIO, C, G, M, N, O) Others: 12.90</description>
+      <guid isPermaLink="false">1ee647dd855bf48839dec0888c81db4851be3d9180e96215cd440e2ef37f23ed</guid>
+    </item>
+    <item>
+      <title>Champignons à la Crème, Hausgemachte Serviettenknödel | Petersilie</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Tagesgerichte (A, C, F, G, O) Others: 7.20</description>
+      <guid isPermaLink="false">f806e138a8d75143f66f67629600512be331b1ecb530e1ab1ab025eb61810b88</guid>
+    </item>
   </channel>
 </rss>
