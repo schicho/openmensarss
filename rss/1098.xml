@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Wed, 09 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Thu, 10 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Tue, 08 Dec 2026 03:19:28 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 00:31:14 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,40 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>eeefGimnopstü, by anonymen Physiker</title>
+      <title>Batatas exp(in)+Topfen/en, by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (A, H, L, O, STUDY TELLER) Others: 5.20</description>
-      <guid isPermaLink="false">43bf75f519dab68e12be0b98b6d52423404b5a5344869a7ea99ec9a40ec788c4</guid>
+      <description>Studyteller (E, O, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">8bfda3b58009b1702faadb082232ed44efd8c338641d6d07797f9f321c7b9c20</guid>
     </item>
     <item>
       <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">d78b36daa7760313a9db0aafc83ecda5e3911e2f710041cc2e11ad02fce832c3</guid>
+      <guid isPermaLink="false">3b5b61533c9389dd52fc14b5ca32142ffcdbea0b8f24188af59c7e973352220a</guid>
     </item>
     <item>
-      <title>Gemüseeintopf, Bulgur | Cashew</title>
+      <title>Süßkartoffel-Eintopf, Erdnüsse | Afrikanische Gewürze | Bohnen</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, H, L, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">0d5b125461cf668b0df89bbfc53f4298ed38aead72577a412502b2839639c37c</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (E, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">de341fa269fba553a55310751a4f11a460478c6bc467e2e8a539263c7498e50e</guid>
     </item>
     <item>
-      <title>Klassisches Paprikahuhn, Paprika Sauce | Hörnchen</title>
+      <title>Faschierter Braten, Kräuter Jus, Erbsen, Erdäpfelpurée</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, O) Others: 8.20</description>
-      <guid isPermaLink="false">f1ff61c966c9351d4538cfb25117d6ff6ada4ed6d25169599fc69c6cbbc904af</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, G, L, M, O) Others: 8.20</description>
+      <guid isPermaLink="false">e0fc43a25b1aa68b6c96315de365e257aca829301df37fcf545d3ab6474c30ee</guid>
     </item>
     <item>
-      <title>Burger vom Bio-Rind, Speck | Tomate | Salat |, Potato Wedges | Coleslaw</title>
+      <title>Gebackene Palatschinken, Topfen | Vanillesauce</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, BIO, C, G, M, N, O) Others: 12.90</description>
-      <guid isPermaLink="false">1ee647dd855bf48839dec0888c81db4851be3d9180e96215cd440e2ef37f23ed</guid>
+      <description>Tagesgerichte (A, C, G, O) Others: 9.30</description>
+      <guid isPermaLink="false">0c16a8d78a781f837bd34fead9be4a88181468bb3ff5fd8c57f779d990718810</guid>
     </item>
     <item>
-      <title>Champignons à la Crème, Hausgemachte Serviettenknödel | Petersilie</title>
+      <title>Käsespätzle nach Bauernart, Speck | Röstzwiebel | Blattsalat</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, F, G, O) Others: 7.20</description>
-      <guid isPermaLink="false">f806e138a8d75143f66f67629600512be331b1ecb530e1ab1ab025eb61810b88</guid>
+      <description>Tagesgerichte (A, C, G, O) Others: 10.50</description>
+      <guid isPermaLink="false">7a91a7dd3ae38a3323665f3e29638681cd6744b07c3bce38f5ae83efb3a18e09</guid>
     </item>
   </channel>
 </rss>
