@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Thu, 10 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Fri, 11 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Wed, 09 Dec 2026 00:31:14 +0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 04:51:51 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,40 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>Batatas exp(in)+Topfen/en, by anonymen Physiker</title>
+      <title>Mitte der KW 50, by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (E, O, STUDY TELLER) Others: 5.20</description>
-      <guid isPermaLink="false">8bfda3b58009b1702faadb082232ed44efd8c338641d6d07797f9f321c7b9c20</guid>
+      <description>Studyteller (F, L, O, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">b0a20be7ce5480ed17fa9a834957c5afc89f2a107f9081891ae3926c8188f94b</guid>
     </item>
     <item>
       <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">3b5b61533c9389dd52fc14b5ca32142ffcdbea0b8f24188af59c7e973352220a</guid>
+      <guid isPermaLink="false">598216797787f7f57f45677de2d4d3868fdee2c0caf635f5ad228fbd948ca402</guid>
     </item>
     <item>
-      <title>Süßkartoffel-Eintopf, Erdnüsse | Afrikanische Gewürze | Bohnen</title>
+      <title>Gemüseeintopf, Hirse | Stangenbohnen | Kräuter</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (E, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">de341fa269fba553a55310751a4f11a460478c6bc467e2e8a539263c7498e50e</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, L, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">0cfdf4aaf0480c9684485d59b012f4dcc98190c96a5df61040b69d0d304d30ea</guid>
     </item>
     <item>
-      <title>Faschierter Braten, Kräuter Jus, Erbsen, Erdäpfelpurée</title>
+      <title>Putenragout, Erdäpfel-Curry | Zartweizen</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, G, L, M, O) Others: 8.20</description>
-      <guid isPermaLink="false">e0fc43a25b1aa68b6c96315de365e257aca829301df37fcf545d3ab6474c30ee</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, O) Others: 8.20</description>
+      <guid isPermaLink="false">632431181db519e4de4bb3a4c75a153047944072aa15917315f29087a3909168</guid>
     </item>
     <item>
-      <title>Gebackene Palatschinken, Topfen | Vanillesauce</title>
+      <title>Rotbarschfilet aus nachhaltiger Fischerei, Kartoffel-Gemüsegratin | Dillrahmsauce</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, G, O) Others: 9.30</description>
-      <guid isPermaLink="false">0c16a8d78a781f837bd34fead9be4a88181468bb3ff5fd8c57f779d990718810</guid>
+      <description>Tagesgerichte (A, C, D, F, G, MSC, O) Others: 10.90</description>
+      <guid isPermaLink="false">547fc9152bdf9077b82666e0b97f95bbd29b968aca7d5d273ff7f95fa52791ed</guid>
     </item>
     <item>
-      <title>Käsespätzle nach Bauernart, Speck | Röstzwiebel | Blattsalat</title>
+      <title>Grünkern-Nuss-Laibchen, Kürbis-Mais-Gemüse | Knackige Salate</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, G, O) Others: 10.50</description>
-      <guid isPermaLink="false">7a91a7dd3ae38a3323665f3e29638681cd6744b07c3bce38f5ae83efb3a18e09</guid>
+      <description>Tagesgerichte (A, C, G, H, L, O) Others: 7.60</description>
+      <guid isPermaLink="false">0ef48c1515d4927c44461adfcaad7e5aa7faaed4537803bec0ba21d813c8d08e</guid>
     </item>
   </channel>
 </rss>
