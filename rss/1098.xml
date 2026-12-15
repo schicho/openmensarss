@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Mon, 14 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Wed, 16 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Mon, 14 Dec 2026 04:47:26 +0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 04:39:16 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,40 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>Stein frisches viel Sohlen cool lasch’, by anonymen Physiker</title>
+      <title>Barilla N°73, by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (A, L, O) Others: 5.20</description>
-      <guid isPermaLink="false">3a98939a34d17edda0aa182d568d2892fa3ba2e1dbb85fd6d13c248ffab0da97</guid>
+      <description>Studyteller (A, H, L, O) Others: 5.20</description>
+      <guid isPermaLink="false">39dcdece27887d4eafa4877274d9fb5a9e3f15931346d7fc1261564d31e4f83d</guid>
     </item>
     <item>
       <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">fe58dacdd6b868cf2adcd27cd3c2c335f5f37ff220ef3ee63618b2daebdb5f12</guid>
+      <guid isPermaLink="false">27e8222b9c93f267f9087af3e573ba32b07ea1b84c414c48c5a89803f681f546</guid>
     </item>
     <item>
-      <title>Boanscharlgulasch, Paprika | Couscous | Kräuter</title>
+      <title>Penne Rigate, Gemüsebolognese | Erbsen-Rucola-Pesto</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, L, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">cfeb4803c2e5f3d1d24f894c0c6d718bb97e67bf45c4316c8feec8dd8bf1032c</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, H, L, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">8bf436146228a7fa3f0b2e068a393d923bb4bfd25abc8ddf326613cb3dd9ff6d</guid>
     </item>
     <item>
-      <title>Putenragout Jägerart, Champignons | Rahmsauce | Spätzle</title>
+      <title>Gyros von der Pute, Kräuterreis | Tzatziki</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, L, O) Others: 8.20</description>
-      <guid isPermaLink="false">8af728f41b231574c7100c6fcc93e50da739d34e61d23a090008b95810a3e59c</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, F, G, O) Others: 8.20</description>
+      <guid isPermaLink="false">f7bb1115f09abd60bee6dbb1bd8c7bfc3c177f9a0eef93e45fc3c91baecfb85b</guid>
     </item>
     <item>
-      <title>Schweinsschnitzel Wiener Art, Kürbispanade | Petersilerdäpfel</title>
+      <title>Burger Teriyaki Style, Hühnerfilet | Pommes frites</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C) Others: 9.70</description>
-      <guid isPermaLink="false">6444d14e82d0f97afcb76ab555f815928df509a9962add118472b6e13f8b669a</guid>
+      <description>Tagesgerichte (A, F, G, N, O) Others: 12.90</description>
+      <guid isPermaLink="false">cc04526e68bfafed3d9dccad5ed78fd6148e2b609d43e8fc52e00ff09fbb77be</guid>
     </item>
     <item>
-      <title>Pilzknödel, Zitronen-Kräutersauce | Selleriechips</title>
+      <title>Halloumi-Burger, Honig-Senf-Sauce | Pommes frites</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, F, G) Others: 7.90</description>
-      <guid isPermaLink="false">3c4287a5752171588ab052d650bf681d03da8f8a917e9ed2bdd841d8e59583fe</guid>
+      <description>Tagesgerichte (A, C, G, M, N, O) Others: 10.70</description>
+      <guid isPermaLink="false">7e94f8c423544dff150f6a880e12b334580f559391b729843867bbefd27c387d</guid>
     </item>
   </channel>
 </rss>
