@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Mensa UNI Passau (Thu, 17 Dec 2026)</title>
+    <title>Mensa UNI Passau (Fri, 18 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Wed, 16 Dec 2026 22:00:42 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 18:48:33 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,76 +14,70 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>Gemüsebrühe mit Käsenockerl</title>
+      <title>Ukrainische Borschtschsuppe</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Suppe (Weizen, Eier, Milch und Milchprodukte, Sellerie, vegetarisch) Students: 0.80, Employees: 1.00, Others: 1.50</description>
-      <guid isPermaLink="false">91c4815f0397f5c2bd014e11f16fd739cbd5899ccbdecdece99b07c219a0843e</guid>
+      <description>Suppe (mit Farbstoff, mit Konservierungsstoff, mit Antioxidationsmittel, mit Phosphat, mit Süssungsmittel Saccharin, Sellerie, Schwefeldioxid und Sulfite, Nitritpökelsalz, Rindfleisch, Schweinefleisch, ZTGF) Students: 0.80, Employees: 1.00, Others: 1.50</description>
+      <guid isPermaLink="false">773184560396325fedc796b6de81b37d27043b3b11765d72edbf288c4ecffc46</guid>
     </item>
     <item>
-      <title>Kartoffelrösti mit feinen Bohnen</title>
+      <title>Zitronenspaghetti mit Pilzragout</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Hauptgerichte (vegan, ZTGF) Students: 2.30, Employees: 3.30, Others: 6.10</description>
-      <guid isPermaLink="false">7ef615dc4c4169ccce884903a80299ff8ab990e88d04650230fec667ed4d2827</guid>
+      <description>Hauptgerichte (Weizen, Sellerie, vegan) Students: 2.30, Employees: 3.30, Others: 6.10</description>
+      <guid isPermaLink="false">3ca637f6902c93f143c410fe5ec8153de55b9b63eece601ac7a8b05a4f96a8c9</guid>
     </item>
     <item>
-      <title>Rote Beete Puffer mit veganem Soja-Dip und Gartengemüse</title>
+      <title>Crepes mit Calvados-Äpfel</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Hauptgerichte (Weizen, Soja, Sellerie, vegan) Students: 3.80, Employees: 4.70, Others: 7.10</description>
-      <guid isPermaLink="false">35c35bc0949cfd11f3a73d22109f404c377a1bd2405e745bb59da0ef4fa7d853</guid>
+      <description>Hauptgerichte (mit Antioxidationsmittel, Weizen, Eier, Milch und Milchprodukte, vegetarisch, Alkohol) Students: 2.70, Employees: 3.70, Others: 6.40</description>
+      <guid isPermaLink="false">e0e0e2940fe6e3ad7b6b66d777e30f66a90d99d252cc30dfb3aaf9e939752ed3</guid>
     </item>
     <item>
-      <title>Gnocchi mit Tomaten</title>
+      <title>Feuriges Kartoffelgulasch</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Hauptgerichte (mit Antioxidationsmittel, Weizen, Milch und Milchprodukte, Sellerie, vegetarisch) Students: 3.80, Employees: 4.70, Others: 7.10</description>
-      <guid isPermaLink="false">83f3aad26744e0cf66cbec33781a1b4f98a1260219e0bf35f73cf55702625d6e</guid>
+      <description>Hauptgerichte (Soja, Sellerie, vegan, ZTGF) Students: 3.30, Employees: 4.10, Others: 6.70</description>
+      <guid isPermaLink="false">5ca2781cd8fd8632e89186c001826c56c62066ca19d5f6cdc7bc544a8411dfdf</guid>
     </item>
     <item>
-      <title>Backhendl mit Kartoffelsalat</title>
+      <title>Seelachs paniert mit Dillmayonaise und Salzkartoffeln</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Hauptgerichte (Weizen, Eier, Sellerie, Senf, Geflügel) Students: 5.50, Employees: 6.70, Others: 8.20</description>
-      <guid isPermaLink="false">6d99bc6673d26ac80e7702cc69c86ad5bdf318d1488a5744f125ec9e74885718</guid>
-    </item>
-    <item>
-      <title>Reis mit Kräuter</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Beilagen (Sellerie, vegan, ZTGF) Students: 1.20, Employees: 1.40, Others: 1.90</description>
-      <guid isPermaLink="false">af3b19b809e7b63b35a9b95f7fbbeae32b0dddf7e5bc75ca3359a41f792a9fb2</guid>
-    </item>
-    <item>
-      <title>Petersilienkartoffeln</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Beilagen (vegan, ZTGF) Students: 1.20, Employees: 1.40, Others: 1.90</description>
-      <guid isPermaLink="false">819e55faf9929bc3a72601fd1c42833450fe85c410f451ffb632b16b984ad0ee</guid>
+      <description>Hauptgerichte (Weizen, Eier, Fisch, Milch und Milchprodukte, Senf) Students: 4.40, Employees: 5.70, Others: 7.40</description>
+      <guid isPermaLink="false">aeee98f5395b679b3a16d32ca4fcbcc5bd9a2e657af65f3cf6a4579fb6e3d159</guid>
     </item>
     <item>
       <title>Gemischter Salat</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Beilagen (mit Farbstoff, mit Antioxidationsmittel, geschwefelt, geschwärzt, Eier, Milch und Milchprodukte, Sellerie, Senf, Schwefeldioxid und Sulfite, vegetarisch) Students: 1.30, Employees: 1.50, Others: 2.00</description>
-      <guid isPermaLink="false">42526c40f017c7cd5d99b0c88f3b292f894041d1d3ff7a3c3cca84590d5d4ea5</guid>
+      <guid isPermaLink="false">63622933f01edaf7e457fb90250429c373ed53a019b7b6c4cdff06954cff404f</guid>
     </item>
     <item>
-      <title>Wirsinggemüse</title>
+      <title>Kartoffel-Gurkensalat</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Beilagen (Milch und Milchprodukte, Sellerie, vegetarisch, ZTGF) Students: 1.40, Employees: 1.50, Others: 2.00</description>
-      <guid isPermaLink="false">1c86cb84666d56a50462bbaa2449f9f77053b904e3920595bd86b52061cff099</guid>
+      <description>Beilagen (Sellerie, Senf, vegan, ZTGF) Students: 1.40, Employees: 1.50, Others: 2.00</description>
+      <guid isPermaLink="false">f7403b2658e1c67bc46d2edd08d247bb9f3fc66aadb312bda805f0a178d66ce2</guid>
     </item>
     <item>
-      <title>Pudding Pistazie</title>
+      <title>Mischgemüse</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Nachspeisen (Milch und Milchprodukte, Walnuss, Pistazie, vegetarisch) Students: 0.90, Employees: 1.10, Others: 1.60</description>
-      <guid isPermaLink="false">87e86aa4e66819dc2626897caa607236edecfde8de0020a9a642b3172e14913a</guid>
+      <description>Beilagen (Sellerie, vegan, ZTGF) Students: 1.40, Employees: 1.50, Others: 2.00</description>
+      <guid isPermaLink="false">50dbee1377810bf1d80507d15ec6bf50a8666e164443d38603a3f5f07ade6ab7</guid>
     </item>
     <item>
-      <title>Veganer Fruchtquark</title>
+      <title>Rosmarinrösti</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Nachspeisen (mit Farbstoff, Soja, vegan) Students: 1.20, Employees: 1.50, Others: 1.70</description>
-      <guid isPermaLink="false">9cfccaa3b7d8ea24db4d0c276a923291a10f5ea48c4705e5cb0599fb5e9c4a59</guid>
+      <description>Beilagen (vegan, ZTGF) Students: 1.40, Employees: 1.50, Others: 2.00</description>
+      <guid isPermaLink="false">6fbfec1714053240e58383ad44a39d79e20893a222a88d16ef112ba914621830</guid>
     </item>
     <item>
-      <title>Schmankerlcreme</title>
+      <title>Haselnussnougatquark</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Nachspeisen (Milch und Milchprodukte, vegetarisch, Alkohol) Students: 1.20, Employees: 1.50, Others: 1.70</description>
-      <guid isPermaLink="false">4503e908644b59d2eb4d4854510c99c3f16fe6d14e7ea10b8badcbce0e14d5c6</guid>
+      <description>Nachspeisen (Soja, Milch und Milchprodukte, Mandel, Haselnuss, Walnuss, Cashew, Pecannuss, Pistazie, Macadamianuss, vegetarisch) Students: 0.90, Employees: 1.10, Others: 1.60</description>
+      <guid isPermaLink="false">6d5015e156b896cdc7a5ab75ce6861b9050db169ba03625c350a1ddd5067b8ff</guid>
+    </item>
+    <item>
+      <title>Kirsch-Tiramisu</title>
+      <link>https://schicho.github.io/openmensarss/</link>
+      <description>Nachspeisen (enthält Sulfite, Weizen, Eier, Milch und Milchprodukte, vegetarisch, Alkohol) Students: 1.20, Employees: 1.50, Others: 1.70</description>
+      <guid isPermaLink="false">373e47bfb6cc8949ddbb133482fdf1bdb473a2cae5a52a9f8a851733ada2dabb</guid>
     </item>
   </channel>
 </rss>

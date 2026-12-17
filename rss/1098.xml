@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Thu, 17 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Fri, 18 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Wed, 16 Dec 2026 22:00:42 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 18:48:33 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,40 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>(1/f)h(rˆ2*pi)((2+i3)ˆ2+5)/12 RAL1027, by anonymen Physiker</title>
+      <title>( s ü e m G s ), ( w i r z ü g ), ( e l h i c i ) S5 S2, Z2 Z1</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Studyteller (A, F, O) Others: 5.20</description>
-      <guid isPermaLink="false">8f80604d30b042c2b2f1ee261b7f97b7c3d4de965818410c9283c14e028824ad</guid>
+      <guid isPermaLink="false">40b1116f960fcafcb2814a06aa5bfb06037ace1dacf4609690647f67987cd1d5</guid>
     </item>
     <item>
       <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">edf252f38928cbc1819e9a7e9257a8f6a1eca9248226ba57573a4611aa01f065</guid>
+      <guid isPermaLink="false">7643381304b5bad7848951b4281a66491b7c491088f39793ed14203c1588b2c8</guid>
     </item>
     <item>
-      <title>Gelbes Thai-Curry, Gemüse | Kokosmilch | Bulgur</title>
+      <title>Würziges Gemüsechili, Bohnen | Mais | Kornspitz</title>
       <link>https://schicho.github.io/openmensarss/</link>
       <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, F, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">6c303aadb7fc18575cf233349484bfecb4d36b5af07248a103addd0b78df3123</guid>
+      <guid isPermaLink="false">3598e7f19073e0edd4a0bd2983a04c8517d63968806fb13d7fdf866292890fa5</guid>
     </item>
     <item>
-      <title>Rindfleisch-Hasche, Knoblauch-Paprika-Dip | Hörnchen</title>
+      <title>Zitronen-Koriander-Huhn, Dinkelreis | Koriander</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, G, O) Others: 8.20</description>
-      <guid isPermaLink="false">b77a1cc3e6b187ba1fba46f933f52dad224aaaa5ebff53f5ef631347b868de8a</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, O) Others: 8.20</description>
+      <guid isPermaLink="false">4115ecab3f80c1ec4cad6ed0b84a4f515f8cac4c7fd77d0867ca78802b0f2e4c</guid>
     </item>
     <item>
-      <title>Geschmortes Hirschragout, Wurzelgemüse | Böhmische Knödel</title>
+      <title>Kartoffel-Gemüse-Auflauf, Feta | Nüsse | Guacamole-Dip | Salat</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, G, L, M, O) Others: 12.90</description>
-      <guid isPermaLink="false">359013c4d40eddde48b64758a4082fb154fbe4d777a568fa7d4a26b0211f0f9d</guid>
+      <description>Tagesgerichte (C, G, H, M, O) Others: 8.60</description>
+      <guid isPermaLink="false">d50534ed03115b1cb9c7b6ef8af135537eeaf29351dfe9c00ae814cfc46755c0</guid>
     </item>
     <item>
-      <title>Grießschmarren, Beerenröster | Staubzucker</title>
+      <title>Gebackener Alaska-Seelachs, nachhaltig gefischt | Zitrone | Erdäpfel-Mayonnaise-Salat</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, G, O) Others: 7.20</description>
-      <guid isPermaLink="false">fc8f029f6d728d11ab9f2df7faf611a42f14b7e7fef9c4fc32642a27d77199b3</guid>
+      <description>Tagesgerichte (A, C, D, G, M, MSC) Others: 9.30</description>
+      <guid isPermaLink="false">2564591f63f7efd34e7f64748db99ef3d8f9230310f348abee7588cc267479e6</guid>
     </item>
   </channel>
 </rss>
