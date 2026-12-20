@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Fri, 18 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Mon, 21 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Thu, 17 Dec 2026 18:48:33 +0000</pubDate>
+    <pubDate>Sun, 20 Dec 2026 18:07:35 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,40 +14,28 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>( s ü e m G s ), ( w i r z ü g ), ( e l h i c i ) S5 S2, Z2 Z1</title>
+      <title>Matrosenküche, Komb=EN(Edelstein) - Kupfer * int(2 * r dr) * Yttrium +, (d/dt (p) * d/dr (d*r2/2)*a+s, by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (A, F, O) Others: 5.20</description>
-      <guid isPermaLink="false">40b1116f960fcafcb2814a06aa5bfb06037ace1dacf4609690647f67987cd1d5</guid>
+      <description>Studyteller (L, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">c2b6fcc950de34a14d3549bebafce20807285b17bf6a028f68c1d1fb4c203829</guid>
     </item>
     <item>
-      <title>Power-Vitamin Bowl, FRISCH, BUNT &amp; VEGAN, Unsere veganen Bowls werden täglich, neu kombiniert &amp; sind die Mahlzeit für, Sonne, Park und Pause</title>
+      <title>Gemüse-Curry Madras, Gemüse | Kurkuma | Ingwer | Jasminreis</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Power Vitamin Bowl (A, F, M, O, VEGAN) Others: 6.50</description>
-      <guid isPermaLink="false">7643381304b5bad7848951b4281a66491b7c491088f39793ed14203c1588b2c8</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (L, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">0a0fab96dd1c61e8e41fcfd106f4ecf4c1af503ef403afc833b1c3023a9b5350</guid>
     </item>
     <item>
-      <title>Würziges Gemüsechili, Bohnen | Mais | Kornspitz</title>
+      <title>Huhn Süß-Sauer, Ananas | Mie-Nudeln | Sweet Chili</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, F, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">3598e7f19073e0edd4a0bd2983a04c8517d63968806fb13d7fdf866292890fa5</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, N, O) Others: 8.20</description>
+      <guid isPermaLink="false">bd0015356530ffb1c032421f732228472e0029e2a7d19bd0b49c2ac0535306cd</guid>
     </item>
     <item>
-      <title>Zitronen-Koriander-Huhn, Dinkelreis | Koriander</title>
+      <title>Schweinsbraten vom Brüsterl, Sauerkraut | Serviettenknödel</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, O) Others: 8.20</description>
-      <guid isPermaLink="false">4115ecab3f80c1ec4cad6ed0b84a4f515f8cac4c7fd77d0867ca78802b0f2e4c</guid>
-    </item>
-    <item>
-      <title>Kartoffel-Gemüse-Auflauf, Feta | Nüsse | Guacamole-Dip | Salat</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (C, G, H, M, O) Others: 8.60</description>
-      <guid isPermaLink="false">d50534ed03115b1cb9c7b6ef8af135537eeaf29351dfe9c00ae814cfc46755c0</guid>
-    </item>
-    <item>
-      <title>Gebackener Alaska-Seelachs, nachhaltig gefischt | Zitrone | Erdäpfel-Mayonnaise-Salat</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, D, G, M, MSC) Others: 9.30</description>
-      <guid isPermaLink="false">2564591f63f7efd34e7f64748db99ef3d8f9230310f348abee7588cc267479e6</guid>
+      <description>Tagesgerichte (A, C, G, O) Others: 10.50</description>
+      <guid isPermaLink="false">85af5356f7b946a267fb8f400cd8c8b737f2122df4a59aff487e6915228c8a9a</guid>
     </item>
   </channel>
 </rss>
