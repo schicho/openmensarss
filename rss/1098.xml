@@ -2,11 +2,11 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Mon, 21 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Tue, 22 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Sun, 20 Dec 2026 18:07:35 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 17:40:37 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
@@ -14,28 +14,28 @@
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
     <item>
-      <title>Matrosenküche, Komb=EN(Edelstein) - Kupfer * int(2 * r dr) * Yttrium +, (d/dt (p) * d/dr (d*r2/2)*a+s, by anonymen Physiker</title>
+      <title>1/f=1/g + 1/b, 1 * (2rPi*h+r2*Pi), by anonymen Physiker</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (L, STUDY TELLER) Others: 5.20</description>
-      <guid isPermaLink="false">c2b6fcc950de34a14d3549bebafce20807285b17bf6a028f68c1d1fb4c203829</guid>
+      <description>Studyteller (A, F, L, M, O, STUDY TELLER) Others: 5.20</description>
+      <guid isPermaLink="false">5343c4de050e6a962279d1ba1a0b3b8cc60a216508520d21b95d8f35ea36bcfd</guid>
     </item>
     <item>
-      <title>Gemüse-Curry Madras, Gemüse | Kurkuma | Ingwer | Jasminreis</title>
+      <title>Linseneintopf, Gemüse | Kräuter | Salzkartoffeln</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (L, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">0a0fab96dd1c61e8e41fcfd106f4ecf4c1af503ef403afc833b1c3023a9b5350</guid>
+      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, F, L, M, O, VEGAN) Others: 7.10</description>
+      <guid isPermaLink="false">59c94e4a4f30a48f87a02e21c57299bd68cdd1800154493a454fb84788859a0e</guid>
     </item>
     <item>
-      <title>Huhn Süß-Sauer, Ananas | Mie-Nudeln | Sweet Chili</title>
+      <title>Rindergeschnetzeltes Esterházy, Wurzelgemüse | Spätzle</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, N, O) Others: 8.20</description>
-      <guid isPermaLink="false">bd0015356530ffb1c032421f732228472e0029e2a7d19bd0b49c2ac0535306cd</guid>
+      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, L, O) Others: 8.20</description>
+      <guid isPermaLink="false">a05e593c20da2475ecbd5fe5b219d06946ecf4f30c33b20fae48dec5b36ad7bb</guid>
     </item>
     <item>
-      <title>Schweinsbraten vom Brüsterl, Sauerkraut | Serviettenknödel</title>
+      <title>Ganslgröstl, Eingelegte rote Zwiebel</title>
       <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, C, G, O) Others: 10.50</description>
-      <guid isPermaLink="false">85af5356f7b946a267fb8f400cd8c8b737f2122df4a59aff487e6915228c8a9a</guid>
+      <description>Tagesgerichte (L, M, O) Others: 10.50</description>
+      <guid isPermaLink="false">560752858796650f51a93fc2bee8dc1e6a550cf7fc7ba522418ca8d1b9c3050b</guid>
     </item>
   </channel>
 </rss>
