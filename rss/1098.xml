@@ -2,40 +2,16 @@
 <?xml-stylesheet type="text/css" href="feed-xml.css"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Wed, 23 Dec 2026)</title>
+    <title>Wien, TU Mensa Markt &amp; M-Cafe Freihaus (Thu, 24 Dec 2026)</title>
     <link>https://schicho.github.io/openmensarss/</link>
     <description>Automated RSS feed using OpenMensa</description>
     <managingEditor>johann.schicho@tuwien.ac.at (OpenMensa RSS Generator)</managingEditor>
-    <pubDate>Tue, 22 Dec 2026 20:10:35 +0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 19:45:57 +0000</pubDate>
     <generator>OpenMensa RSS Generator</generator>
     <image>
       <url>https://schicho.github.io/openmensarss/omrss.gif</url>
       <title>OpenMensa RSS Generator</title>
       <link>https://schicho.github.io/openmensarss/</link>
     </image>
-    <item>
-      <title>sqrt( Äpfel), (47°29’55.6” 19°03’43.2”), by anonymen Physiker</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Studyteller (A, F, L, O, STUDY TELLER) Others: 5.20</description>
-      <guid isPermaLink="false">3fe34dd0efc37e1b517afe37e674ec7a7eb4202ac9424188073cd84599bc47b9</guid>
-    </item>
-    <item>
-      <title>Erdäpfelgulasch, Boanscharl | Paprikawürfel | Semmel</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Vegan (inkl. Suppe oder Beilagensalat) (A, F, L, O, VEGAN) Others: 7.10</description>
-      <guid isPermaLink="false">e268705261019d8138673d01abbb0388a728ac42e825a281e090d621825fd05b</guid>
-    </item>
-    <item>
-      <title>Überbackene Schinkenfleckerl, Käsekruste | Knoblauchdip</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Menü Herzhaft (inkl. Suppe oder Beilagensalat) (A, C, F, G, O) Others: 8.20</description>
-      <guid isPermaLink="false">bd6049abb04016a9ee8c477acfe977075f65223007a6d83a48a43f9a69e0b6ba</guid>
-    </item>
-    <item>
-      <title>Gebackene Apfelradln, Zimtzucker | Vanillesauce | Karamell</title>
-      <link>https://schicho.github.io/openmensarss/</link>
-      <description>Tagesgerichte (A, G) Others: 7.20</description>
-      <guid isPermaLink="false">e749c4ea265cd20052637a0817ea8938640f47eb9df4f0aa72d1ca57fa007b58</guid>
-    </item>
   </channel>
 </rss>
